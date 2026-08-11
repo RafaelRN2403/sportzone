@@ -1,0 +1,18 @@
+# Logs y errores del servidor (pueden contener rutas internas)
+storage/*.log
+storage/*
+
+# Archivos subidos por usuarios (si algún día se usa esa carpeta)
+uploads/*
+!uploads/.htaccess
+
+# Configuración local de base de datos con credenciales reales
+config/database.php
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Dependencias si alguna vez se agregan (node_modules, vendor, etc.)
+node_modules/
+vendor/

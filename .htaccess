@@ -1,0 +1,11 @@
+# Seguridad general del sitio
+
+# No mostrar el listado de archivos de ninguna carpeta
+Options -Indexes
+
+# Cabeceras de seguridad básicas
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
